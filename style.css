@@ -1,0 +1,60 @@
+/* Seleciona todas as tags do documento html */
+*{
+    /* altera o espaçamento interno */
+   padding: 0;
+   /* altera o espaçamento externo de uma tag */
+   margin: 0;
+   /* altera a familia da fonte */
+   font-family: Arial, Helvetica, sans-serif;
+}
+/* seleciona o cabeçalho */
+header{
+    /* altera a cor do cabeçalho */
+    background-color: coral;
+    padding: 30px;
+    
+   
+}
+h1{
+    /* altera o tamanho da fonte */
+    font-size: 16px;
+    /* ajustar altura  */
+    margin-top: 7px;
+
+}
+/* lista */
+ul{
+    /* retira os estilos da lista */
+    list-style: none;
+    /* altera o alinhamento dos itens */
+    display: flex;
+    
+}
+/* itens da lista    */
+li{
+    /* padding altera o espaçamento interno da tag */
+    padding: 10px;
+}
+/* links externos */
+a{
+    /* retira o sublinhado do texto */
+    text-decoration: none;
+    /* altera a cor da fonte */
+    color:red;
+}
+/* area de navegação */
+#navegação{
+    /* altera o alinhamento dos itens */
+    display: flex;
+    /* alinha o conteudo com o espaçamento */
+    justify-content: space-between;
+}
+li:hover{
+    /* comando que quando a pessoa passa o mouse encima das listas, como o "home","sobre" e "contato" muda a cor */
+    background-color: aqua;
+    /* border radius altera a curvatura da borda */
+    border-radius: 10px;
+    /* adciona uma transição */
+    transition: linear 1s;
+
+}
